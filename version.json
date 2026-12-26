@@ -1,9 +1,10 @@
 {
-  "vc": 1,
-  "versionCode": 1,
-  "versionName": "1.0",
-  "url": "https://raw.githubusercontent.com/mimoeissa-apps/mimo-app/main/mimo-vc1.apk",
-  "apk": "https://raw.githubusercontent.com/mimoeissa-apps/mimo-app/main/mimo-vc1.apk",
-  "size": 1165157,
-  "notes": "أول إصدار باسم ميمو: الشعار الأصلي بحجم أوضح جوه الأيقونة، والتحديثات بقت تلقائية من مستودع ميمو. لو جاي من النسخة القديمة، اعمل نسخة احتياطية من هناك واسترجعها هنا."
+ "vc": 5,
+ "versionCode": 5,
+ "versionName": "1.2",
+ "url": "https://raw.githubusercontent.com/mimoeissa-apps/mimo-app/main/mimo-vc5.apk",
+ "apk": "https://raw.githubusercontent.com/mimoeissa-apps/mimo-app/main/mimo-vc5.apk",
+ "size": 1230628,
+ "sha256": "ba98e7292f041e139c975bf3deef2d302a5e9541c3e0ae50ae58693d14840c92",
+ "notes": "نسخة 1.2: التحديث بقى من جوه التطبيق نفسه — بينزّل الملف ويتحقق من الحجم والبصمة ويثبّته من غير متصفح ولا تنزيل في التنزيلات، ولو أي خطوة فشلت بيرجع للطريقة القديمة ويقولك السبب. وشيلنا كارت «الحساب» من الإعدادات، وكارت «مبيعات آخر ٧ أيام» من الرئيسية، وبقايا صفحة المستخدمين والصلاحيات. والدليل فيه قسم جديد بيشرح التحديث خطوة بخطوة."
 }
